@@ -284,7 +284,7 @@ const products = [
         name: "Gold Pendant Necklace",
         price: 799,
         category: "Accessories",
-        image: "https://images.unsplash.com/photo-1611652022419-a9419f74343d?w=700"
+        image: "https://images.unsplash.com/photo-1602173574767-37ac01994b2a?w=700"
     },
     {
         id: 42,
@@ -368,14 +368,168 @@ const products = [
         name: "Traditional Kundan Anklet",
         price: 699,
         category: "Jewellery",
-        image: "https://images.unsplash.com/photo-1611652022419-a9419f74343d?w=700"
+        image: "https://images.unsplash.com/photo-1630019852942-f89202989a59?w=700"
     },
     {
         id: 54,
         name: "Floral Statement Brooch",
         price: 599,
         category: "Jewellery",
-        image: "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=700"
+        image: "https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=700"
+    },
+    {
+        id: 55,
+        name: "Relaxed Fit Hoodie",
+        price: 1299,
+        category: "Men",
+        image: "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=700"
+    },
+    {
+        id: 56,
+        name: "Textured Casual Shirt",
+        price: 1099,
+        category: "Men",
+        image: "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?w=700"
+    },
+    {
+        id: 57,
+        name: "Women's Evening Dress",
+        price: 1799,
+        category: "Women",
+        image: "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=700"
+    },
+    {
+        id: 58,
+        name: "Women's Casual Jumpsuit",
+        price: 1499,
+        category: "Women",
+        image: "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=700"
+    },
+    {
+        id: 59,
+        name: "Kids' Quilted Jacket",
+        price: 1199,
+        category: "Kids",
+        image: "https://images.unsplash.com/photo-1566004100631-35d015d6a491?w=700"
+    },
+    {
+        id: 60,
+        name: "Kids' Soft Knit Sweater",
+        price: 799,
+        category: "Kids",
+        image: "https://images.unsplash.com/photo-1519689680058-324335c77eba?w=700"
+    },
+    {
+        id: 61,
+        name: "Minimalist Silver Watch",
+        price: 1499,
+        category: "Accessories",
+        image: "https://images.unsplash.com/photo-1524805444758-089113d48a6d?w=700"
+    },
+    {
+        id: 62,
+        name: "Gold-Tone Pendant",
+        price: 699,
+        category: "Accessories",
+        image: "https://images.unsplash.com/photo-1611652022419-a9419f74343d?w=700"
+    },
+    {
+        id: 63,
+        name: "Everyday Running Shoes",
+        price: 1799,
+        category: "Shoes",
+        image: "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?w=700"
+    },
+    {
+        id: 64,
+        name: "Classic Low-Top Shoes",
+        price: 1499,
+        category: "Shoes",
+        image: "https://images.unsplash.com/photo-1560343090-f0409e92791a?w=700"
+    },
+    {
+        id: 65,
+        name: "Modern Living Room Decor",
+        price: 2499,
+        category: "Home",
+        image: "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=700"
+    },
+    {
+        id: 66,
+        name: "Contemporary Home Accent",
+        price: 1299,
+        category: "Home",
+        image: "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=700"
+    },
+    {
+        id: 67,
+        name: "Nourishing Skincare Set",
+        price: 999,
+        category: "Beauty",
+        image: "https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?w=700"
+    },
+    {
+        id: 68,
+        name: "Daily Hydration Moisturizer",
+        price: 649,
+        category: "Beauty",
+        image: "https://images.unsplash.com/photo-1612817288484-6f916006741a?w=700"
+    },
+    {
+        id: 69,
+        name: "Layered Gold Necklace",
+        price: 1199,
+        category: "Jewellery",
+        image: "https://images.unsplash.com/photo-1617038220319-276d3cfab638?w=700"
+    },
+    {
+        id: 70,
+        name: "Everyday Silver Jewellery Set",
+        price: 899,
+        category: "Jewellery",
+        image: "https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=700"
+    },
+    {
+        id: 71,
+        name: "Neutral Living Room Throw",
+        price: 1199,
+        category: "Home",
+        image: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=700"
+    },
+    {
+        id: 72,
+        name: "Modern Accent Chair",
+        price: 4999,
+        category: "Home",
+        image: "https://images.unsplash.com/photo-1615874694520-474822394e73?w=700"
+    },
+    {
+        id: 73,
+        name: "Gentle Facial Cleanser",
+        price: 499,
+        category: "Beauty",
+        image: "https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?w=700"
+    },
+    {
+        id: 74,
+        name: "Nourishing Body Lotion",
+        price: 599,
+        category: "Beauty",
+        image: "https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?w=700"
+    },
+    {
+        id: 75,
+        name: "Pearl Drop Earrings",
+        price: 799,
+        category: "Jewellery",
+        image: "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=700"
+    },
+    {
+        id: 76,
+        name: "Minimalist Ring Set",
+        price: 899,
+        category: "Jewellery",
+        image: "https://images.unsplash.com/photo-1596944924616-7b38e7cfac36?w=700"
     }
 ];
 
@@ -402,6 +556,49 @@ function loadCart() {
 
 let cart = loadCart();
 
+function loadWishlist() {
+    try {
+        const saved = JSON.parse(
+            localStorage.getItem("shoppyWishlist") || "[]"
+        );
+
+        if (!Array.isArray(saved)) return [];
+
+        return saved.filter(id =>
+            Number.isInteger(id) &&
+            products.some(product => product.id === id)
+        );
+    } catch (error) {
+        console.error("Could not read the saved wishlist.", error);
+        return [];
+    }
+}
+
+let wishlist = loadWishlist();
+
+function saveWishlist() {
+    try {
+        localStorage.setItem("shoppyWishlist", JSON.stringify(wishlist));
+    } catch (error) {
+        console.error("Could not save the wishlist.", error);
+    }
+}
+
+function toggleWishlist(id) {
+    id = Number(id);
+
+    if (wishlist.includes(id)) {
+        wishlist = wishlist.filter(item => item !== id);
+    } else {
+        wishlist.push(id);
+    }
+
+    saveWishlist();
+    renderProducts();
+    renderWishlist();
+}
+
+
 function saveCart() {
     try {
         localStorage.setItem("shoppyCart", JSON.stringify(cart));
@@ -414,32 +611,164 @@ function money(amount) {
     return `₹${amount.toLocaleString("en-IN")}`;
 }
 
-function productCard(product) {
+function productCartControl(product) {
     const cartItem = cart.find(item => item.id === product.id);
     const quantity = cartItem ? cartItem.quantity : 0;
 
+    if (quantity === 0) {
+        return `
+            <button class="add-btn" type="button"
+                onclick="addToCart(${product.id})">Add to Cart</button>
+        `;
+    }
+
     return `
-        <article class="product-card">
-            <div class="product-image-wrap">
-                <img src="${product.image}" alt="${product.name}" loading="lazy">
-                <span class="product-tag">${product.category}</span>
+        <div class="product-cart-control">
+            <span>In cart</span>
+            <div class="quantity product-quantity"
+                aria-label="Quantity of ${product.name} in cart">
+                <button type="button" aria-label="Remove one ${product.name}"
+                    onclick="changeQuantity(${product.id}, -1)">−</button>
+                <span>${quantity}</span>
+                <button type="button" aria-label="Add one ${product.name}"
+                    onclick="changeQuantity(${product.id}, 1)">+</button>
             </div>
-            <div class="product-info">
-                <h3>${product.name}</h3>
-                <p class="price">${money(product.price)}</p>
-                <div class="product-cart-control">
-                    <span>Add to cart</span>
-                    <div class="quantity product-quantity" aria-label="Quantity for ${product.name}">
-                        <button type="button" aria-label="Decrease ${product.name} quantity"
-                            onclick="changeQuantity(${product.id}, -1)" ${quantity === 0 ? "disabled" : ""}>−</button>
-                        <span>${quantity}</span>
-                        <button type="button" aria-label="Add one ${product.name}"
-                            onclick="addToCart(${product.id})">+</button>
-                    </div>
-                </div>
-            </div>
-        </article>
+        </div>
     `;
+}
+
+function getProductDescription(product) {
+    const categoryDescriptions = {
+        Men: "An easy-to-style wardrobe pick for everyday looks.",
+        Women: "A versatile addition to your wardrobe for everyday wear or special plans.",
+        Kids: "A playful everyday pick for little wardrobes and busy days.",
+        Accessories: "A finishing touch to pair with your favourite looks.",
+        Shoes: "A versatile footwear pick for everyday outfits.",
+        Home: "A thoughtful accent to bring warmth and personality to your space.",
+        Beauty: "A beauty essential for a simple, feel-good routine.",
+        Jewellery: "A polished finishing touch for everyday wear or special occasions."
+    };
+    const description = categoryDescriptions[product.category] ||
+        "A considered pick from the Shoppy collection.";
+    return `${product.name} is part of our ${product.category} collection. ${description}`;
+}
+
+function productCard(product) {
+    return `
+
+
+    <article class="product-card">
+        <div class="product-image-wrap">
+            <button class="product-image-trigger" type="button"
+                aria-label="View details for ${product.name}"
+                onclick="showProductDetails(${product.id})">
+                <img src="${product.image}" alt="">
+            </button>
+
+            <span class="product-tag">${product.category}</span>
+
+            <button class="wishlist-btn"
+                type="button"
+                aria-label="${wishlist.includes(product.id) ? "Remove" : "Add"} ${product.name} ${wishlist.includes(product.id) ? "from" : "to"} wishlist"
+                aria-pressed="${wishlist.includes(product.id)}"
+                onclick="toggleWishlist(${product.id})">
+                ${wishlist.includes(product.id) ? "❤️" : "♡"}
+            </button>
+
+        </div>
+
+        <div class="product-info">
+            <h3>
+                <button class="product-name-trigger" type="button"
+                    onclick="showProductDetails(${product.id})">${product.name}</button>
+            </h3>
+            <p class="price">${money(product.price)}</p>
+            <button class="details-btn" type="button"
+                onclick="showProductDetails(${product.id})">View details</button>
+            ${productCartControl(product)}
+        </div>
+    </article>
+    `;
+
+}
+
+function initializeProductDetailsDialog() {
+    const existingDialog = document.getElementById("product-details-dialog");
+    if (existingDialog) {
+        return;
+    }
+
+    const dialog = document.createElement("dialog");
+    dialog.id = "product-details-dialog";
+    dialog.className = "product-details-dialog";
+    dialog.setAttribute("aria-labelledby", "product-details-name");
+    dialog.innerHTML = `
+        <button class="product-details-close" type="button" aria-label="Close product details">×</button>
+        <div class="product-details-layout">
+            <img class="product-details-image" id="product-details-image" alt="">
+            <div class="product-details-copy">
+                <p class="product-details-category" id="product-details-category"></p>
+                <h2 id="product-details-name"></h2>
+                <p class="product-details-price" id="product-details-price"></p>
+                <p class="product-details-offer" id="product-details-offer" hidden></p>
+                <p class="product-details-rating" id="product-details-rating" role="img"></p>
+                <p class="product-details-description" id="product-details-description"></p>
+                <button class="add-btn product-details-add" id="product-details-add" type="button">Add to Cart</button>
+            </div>
+        </div>
+    `;
+    document.body.appendChild(dialog);
+
+    dialog.querySelector(".product-details-close").addEventListener("click", () => {
+        dialog.close();
+    });
+    dialog.querySelector("#product-details-add").addEventListener("click", () => {
+        addToCart(Number(dialog.dataset.productId));
+        dialog.close();
+    });
+    dialog.addEventListener("click", event => {
+        if (event.target === dialog) {
+            dialog.close();
+        }
+    });
+}
+
+function showProductDetails(id) {
+    const product = products.find(item => item.id === Number(id));
+    const dialog = document.getElementById("product-details-dialog");
+    if (!product || !dialog) {
+        console.error(`Could not open product details for product ${id}.`);
+        return;
+    }
+
+    if (dialog.open) {
+        dialog.close();
+    }
+
+    dialog.dataset.productId = product.id;
+    const image = dialog.querySelector("#product-details-image");
+    image.src = product.image;
+    image.alt = product.name;
+    dialog.querySelector("#product-details-category").textContent = product.category;
+    dialog.querySelector("#product-details-name").textContent = product.name;
+    dialog.querySelector("#product-details-price").textContent = money(product.price);
+    const offerElement = dialog.querySelector("#product-details-offer");
+    const offers = {
+        Beauty: "20% OFF — Save 20% on beauty and cosmetics favourites.",
+        Accessories: "BUY 1, GET 1 — Buy 1 Get 1 on accessories."
+    };
+    offerElement.textContent = offers[product.category] || "";
+    offerElement.hidden = !offers[product.category];
+    const ratingElement = dialog.querySelector("#product-details-rating");
+    const hasRating = Number.isFinite(product.rating);
+    const rating = hasRating ? product.rating : 4.5;
+    ratingElement.textContent = `★★★★½ ${rating.toFixed(1)}/5${hasRating ? "" : " · sample"}`;
+    ratingElement.setAttribute(
+        "aria-label",
+        `${hasRating ? "Rating" : "Sample rating"} ${rating.toFixed(1)} out of 5`
+    );
+    dialog.querySelector("#product-details-description").textContent = getProductDescription(product);
+    dialog.showModal();
 }
 
 function getCartCount() {
@@ -470,6 +799,8 @@ function addToCart(id) {
     saveCart();
     renderCartCount();
     renderProducts();
+    renderCart();
+    renderWishlist();
 }
 
 function changeQuantity(id, amount) {
@@ -486,6 +817,7 @@ function changeQuantity(id, amount) {
     saveCart();
     renderProducts();
     renderCart();
+    renderWishlist();
 }
 
 function removeCartItem(id) {
@@ -493,6 +825,7 @@ function removeCartItem(id) {
     saveCart();
     renderProducts();
     renderCart();
+    renderWishlist();
 }
 
 function renderCart() {
@@ -501,6 +834,11 @@ function renderCart() {
     if (!itemsContainer) {
         return;
     }
+    
+
+
+    
+
 
     const cartProducts = cart.map(item => {
         const product = products.find(entry => entry.id === item.id);
@@ -542,7 +880,7 @@ function renderCart() {
 
     const subtotal = cartProducts.reduce((total, item) =>
         total + item.price * item.quantity, 0);
-    const delivery = subtotal === 0 || subtotal >= 2000 ? 0 : 99;
+    const delivery = subtotal === 0 || subtotal > 999 ? 0 : 99;
     const subtotalElement = document.getElementById("subtotal");
     const deliveryElement = document.getElementById("delivery");
     const totalElement = document.getElementById("total");
@@ -556,6 +894,33 @@ function renderCart() {
     }
     if (totalElement) totalElement.textContent = money(subtotal + delivery);
     if (checkoutButton) checkoutButton.disabled = cartProducts.length === 0;
+    renderProductSearch();
+}
+
+function renderProductSearch() {
+    const searchInput = document.getElementById("product-search");
+    const resultsContainer = document.getElementById("product-search-results");
+    const status = document.getElementById("product-search-status");
+    if (!searchInput || !resultsContainer || !status) {
+        return;
+    }
+
+    const query = searchInput.value.trim().toLocaleLowerCase();
+    if (!query) {
+        resultsContainer.hidden = true;
+        resultsContainer.innerHTML = "";
+        status.textContent = "";
+        return;
+    }
+
+    const matches = products.filter(product =>
+        `${product.name} ${product.category}`.toLocaleLowerCase().includes(query)
+    );
+    resultsContainer.innerHTML = matches.map(productCard).join("");
+    resultsContainer.hidden = matches.length === 0;
+    status.textContent = matches.length
+        ? `${matches.length} product${matches.length === 1 ? "" : "s"} found`
+        : "No products found. Try another search.";
 }
 
 function checkout() {
@@ -566,17 +931,24 @@ function checkout() {
     alert("Thank you for shopping with Shoppy! Checkout is a demo.");
     cart = [];
     saveCart();
+    renderProducts();
     renderCart();
+    renderWishlist();
 }
 
 function renderProducts() {
-    const homeProducts = document.getElementById("home-products");
-    if (homeProducts) {
-        const lifestyleProducts = products.filter(product =>
-            ["Home", "Beauty", "Jewellery"].includes(product.category)
-        );
-        homeProducts.innerHTML = lifestyleProducts.map(productCard).join("");
-    }
+    const homeCollections = {
+        "featured-products": [1, 2, 3, 4, 7, 9, 43, 47],
+        "new-arrivals": [71, 72, 73, 74, 75, 76],
+        "best-sellers": [1, 2, 7, 9, 20, 41, 43, 47]
+    };
+    Object.entries(homeCollections).forEach(([containerId, productIds]) => {
+        const container = document.getElementById(containerId);
+        if (container) {
+            const collection = products.filter(product => productIds.includes(product.id));
+            container.innerHTML = collection.map(productCard).join("");
+        }
+    });
 
     const productList = document.getElementById("product-list");
     if (!productList) {
@@ -592,16 +964,34 @@ function renderProducts() {
         lifestyle: ["Home", "Beauty", "Jewellery"]
     };
     const requestedCategory = new URLSearchParams(window.location.search).get("category");
+    const beautyOffer = document.getElementById("beauty-offer");
+    if (beautyOffer) {
+        beautyOffer.hidden = requestedCategory !== "Beauty";
+    }
+
     const selectedCategories = page === "lifestyle" && categories.lifestyle.includes(requestedCategory)
         ? [requestedCategory]
         : categories[page];
-    const visibleProducts = selectedCategories
+    const categoryProducts = selectedCategories
         ? products.filter(product => selectedCategories.includes(product.category))
         : products;
+    const searchInput = document.getElementById("product-search");
+    const searchStatus = document.getElementById("product-search-status");
+    const query = searchInput ? searchInput.value.trim().toLocaleLowerCase() : "";
+    const visibleProducts = query
+        ? categoryProducts.filter(product =>
+            `${product.name} ${product.category}`.toLocaleLowerCase().includes(query)
+        )
+        : categoryProducts;
 
     productList.innerHTML = visibleProducts.length
         ? visibleProducts.map(productCard).join("")
-        : `<p class="empty-category">New styles are on the way. Check back soon!</p>`;
+        : `<p class="empty-category">${query ? "No products match your search." : "New styles are on the way. Check back soon!"}</p>`;
+    if (searchStatus) {
+        searchStatus.textContent = query
+            ? `${visibleProducts.length} product${visibleProducts.length === 1 ? "" : "s"} found`
+            : "";
+    }
 
     if (page === "accessories") {
         const heading = document.getElementById("page-heading");
@@ -622,9 +1012,11 @@ function renderProducts() {
 }
 
 document.addEventListener("DOMContentLoaded", () => {
+    initializeProductDetailsDialog();
     renderCartCount();
     renderProducts();
     renderCart();
+    renderWishlist();
 
     const contactForm = document.getElementById("contact-form");
     if (contactForm) {
@@ -644,4 +1036,57 @@ document.addEventListener("DOMContentLoaded", () => {
     if (checkoutButton) {
         checkoutButton.addEventListener("click", checkout);
     }
+
+    const productSearch = document.getElementById("product-search");
+    if (productSearch) {
+        productSearch.addEventListener("input", () => {
+            if (document.getElementById("product-list")) {
+                renderProducts();
+            } else {
+                renderProductSearch();
+            }
+        });
+    }
 });
+
+function renderWishlist() {
+    const container = document.getElementById("wishlist-items");
+
+    if (!container) return;
+
+    const savedProducts = products.filter(product =>
+        wishlist.includes(product.id)
+    );
+
+    if (savedProducts.length === 0) {
+        container.innerHTML = `
+            <div class="empty-cart wishlist-empty">
+                <span class="empty-cart-icon" aria-hidden="true">❤️</span>
+                <h2>Your wishlist is empty</h2>
+                <p>Save the styles you love and they will be waiting here.</p>
+                <a class="shop-btn" href="index.html">Explore products</a>
+            </div>
+        `;
+        return;
+    }
+
+    container.innerHTML = savedProducts.map(productCard).join("");
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
