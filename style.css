@@ -1030,3 +1030,86 @@ footer {
         font-size: 34px;
     }
 }
+
+/* PRODUCT NAME */
+.product-name-trigger {
+    color: #8B4513 !important;
+    font-size: 19px;
+    font-weight: bold;
+    background: transparent !important;
+    border: none !important;
+    padding: 0;
+}
+
+.product-name-trigger:hover {
+    color: #E67E22 !important;
+}
+
+/* VIEW DETAILS BUTTON */
+.details-btn {
+    background: linear-gradient(135deg, #8E44AD, #C039A8) !important;
+    color: white !important;
+    border: none !important;
+    padding: 10px 18px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.details-btn:hover {
+    background: #6C3483 !important;
+    transform: translateY(-2px);
+}
+
+/* ADD TO CART BUTTON */
+.add-btn {
+    background: linear-gradient(135deg, #E67E22, #D35400) !important;
+    color: white !important;
+    border: none !important;
+    padding: 11px 18px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.add-btn:hover {
+    background: #BA4A00 !important;
+    transform: translateY(-2px);
+}
+
+/* HEART / WISHLIST BUTTON */
+.wishlist-btn {
+    background: #FFE4E8 !important;
+    color: #E91E63 !important;
+    border: 2px solid #FFB6C1 !important;
+    border-radius: 50%;
+    width: 42px;
+    height: 42px;
+    font-size: 23px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.wishlist-btn:hover {
+    background: #E91E63 !important;
+    color: white !important;
+    transform: scale(1.1);
+}
+
+/* PRICE */
+.product-info .price {
+    color: #198754 !important;
+    font-size: 19px;
+    font-weight: bold;
+}
+
+/* QUANTITY BUTTONS */
+.product-quantity button {
+    background: #3498DB !important;
+    color: white !important;
+    border: none !important;
+    border-radius: 5px;
+    cursor: pointer;
+}
